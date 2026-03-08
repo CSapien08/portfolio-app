@@ -29,6 +29,9 @@ module.exports = {
   },
   resolve: {
     extensions: [".js", ".jsx"],   // <- lets you import without specifying extension
+    alias: {
+      '@component-library': path.resolve(__dirname, 'component-library/dist'),
+    },
   },
   devServer: {
     static: path.join(__dirname, "dist"),

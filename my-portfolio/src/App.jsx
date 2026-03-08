@@ -5,26 +5,23 @@ import Projects from './pages/projects';
 import Resume from './pages/resume';
 import Life from './pages/life'
 import './App.css';
-import 'bootstrap/dist/css/bootstrap.min.css';
 
 import {
   BrowserRouter as Router,
-  Switch,
-  Route,
-  Link,
-  Redirect
+  Routes,
+  Route
 } from "react-router-dom";
 
 const App = () => {
   return (
     <Router>
-      <Switch>
-        <Route exact path='/' component={HomePage} />
-        <Route exact path='/aboutme' component={AboutMe} />
-        <Route exact path='/projects' component={Projects} />
-        <Route exact path='/resume' component={Resume} />
-        <Route exact path='/life' component={Life} />
-      </Switch>
+      <Routes>
+        <Route exact path='/' element={<HomePage />} />
+        <Route exact path='/aboutme' element={<AboutMe />} />
+        <Route exact path='/projects' element={<Projects />} />
+        <Route exact path='/resume' element={<Resume />} />
+        <Route exact path='/life' element={<Life />} />
+      </Routes>
     </Router>
   )
 }

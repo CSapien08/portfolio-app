@@ -5,7 +5,6 @@ class Projects extends Component {
     render() {
       return (
       <>
-        
         <h1>Testing the Projects page</h1>
       </>
       )
