@@ -1,5 +1,5 @@
 import React from 'react';
-import NavigationHeader from '@component-library';
+import { NavigationHeader } from 'component-library';
 
 export const HomePage = () => {
   const textForBio = `I am a father, veteran, sports enthusiast and a Full Stack Software Engineer. I currently live
