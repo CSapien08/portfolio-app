@@ -1,0 +1,8 @@
+{
+  "name": "portfolio-app",
+  "private": true,
+  "workspaces": [
+    "my-portfolio",
+    "component-library"
+  ]
+}

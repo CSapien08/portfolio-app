@@ -12,7 +12,7 @@ export const HomePage = () => {
 
   return (
     <>
-      <NavigationHeader />
+      <NavigationHeader portfolioName="Chauncy Sapien" />
       <div className='home-page-parent'>
         <div className='home-page-img'></div>
         <div className='about-me-info add-break'>
@@ -22,7 +22,7 @@ export const HomePage = () => {
         </div>
       </div>
       <div className='add-break'>
-        Foot
+        Footer
       </div>
     </>
   )
